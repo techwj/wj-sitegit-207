@@ -1,0 +1,71 @@
+{
+  "siteId": "e-signature-contract-tools",
+  "generatedAt": "2026-06-12T16:23:56.923178",
+  "categories": [
+    "beginner-e-signature-contract-tools",
+    "advanced-e-signature-contract-tools",
+    "tips-e-signature-contract-tools",
+    "history-e-signature-contract-tools",
+    "trending-e-signature-contract-tools",
+    "tutorials-e-signature-contract-tools"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-e-signature-contract-tools",
+      "category_name": "Beginner E-Signature Contract Tools"
+    },
+    {
+      "category_slug": "advanced-e-signature-contract-tools",
+      "category_name": "Advanced E-Signature Contract Tools"
+    },
+    {
+      "category_slug": "tips-e-signature-contract-tools",
+      "category_name": "E-Signature Contract Tools Tips"
+    },
+    {
+      "category_slug": "history-e-signature-contract-tools",
+      "category_name": "E-Signature Contract Tools History"
+    },
+    {
+      "category_slug": "trending-e-signature-contract-tools",
+      "category_name": "Trending E-Signature Contract Tools"
+    },
+    {
+      "category_slug": "tutorials-e-signature-contract-tools",
+      "category_name": "E-Signature Contract Tools Tutorials"
+    }
+  ],
+  "articleCount": 108,
+  "design": {
+    "site_id": "e-signature-contract-tools",
+    "color_scheme": {
+      "name": "Purple Dream",
+      "primary": "#6b21a8",
+      "secondary": "#a855f7",
+      "accent": "#d8b4fe",
+      "background": "#faf5ff",
+      "text": "#581c87",
+      "light": "#f3e8ff"
+    },
+    "font": {
+      "name": "Inter",
+      "family": "'Inter', system-ui, sans-serif",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');"
+    },
+    "layout": "minimal",
+    "border_radius": "8px",
+    "box_shadow": "0 1px 3px rgba(0,0,0,0.1)",
+    "article_card_style": "grid",
+    "header_style": "minimal",
+    "footer_style": "simple",
+    "modules": [
+      "trending-articles",
+      "featured-section",
+      "newsletter-signup",
+      "social-links",
+      "recent-comments"
+    ],
+    "site_title": "E-Signature Contract Tools Central",
+    "articles_per_row": 1
+  }
+}
